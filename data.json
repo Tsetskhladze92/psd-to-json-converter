@@ -1,0 +1,22 @@
+{
+    "document": {
+        "filename": "test_file.png",
+        "width": 200,
+        "height": 200,
+        "format": "PNG",
+        "mode": "RGBA"
+    },
+    "hierarchy": [
+        {
+            "name": "Main_layer",
+            "type": "pixel_layer",
+            "visible": true,
+            "rect": {
+                "x": 0,
+                "y": 0,
+                "w": 200,
+                "h": 200
+            }
+        }
+    ]
+}
